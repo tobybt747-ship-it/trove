@@ -1,0 +1,2925 @@
+[
+ {
+  "id": "vumeto",
+  "name": "Vumeto",
+  "url": "https://vumeto.live/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Dual audio",
+   "Subs"
+  ],
+  "note": "Fast 4K player with an ad toggle and external subtitles.",
+  "pick": true
+ },
+ {
+  "id": "7movies",
+  "name": "7Movies",
+  "url": "https://7movies.mn/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Dual audio",
+   "Subs"
+  ],
+  "note": "Big 4K catalogue; fresh mirrors live at 7domains.fans.",
+  "pick": true
+ },
+ {
+  "id": "catflix",
+  "name": "Catflix",
+  "url": "https://catflix.mov/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Subs"
+  ],
+  "note": "Clean 4K player with a built-in ad toggle.",
+  "pick": true
+ },
+ {
+  "id": "popcornmovies",
+  "name": "PopcornMovies",
+  "url": "https://popcornmovies.st/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Subs"
+  ],
+  "note": "Steady 4K library, mirror at bingebox.st.",
+  "pick": true
+ },
+ {
+  "id": "atlantic",
+  "name": "Atlantic",
+  "url": "https://atlantic.bz/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Dual audio",
+   "Subs"
+  ],
+  "note": "Dual-audio 4K with external subs; mirror at fprime.at.",
+  "pick": true
+ },
+ {
+  "id": "shuttletv",
+  "name": "ShuttleTV",
+  "url": "https://shuttletv.pk/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Dual audio",
+   "Subs"
+  ],
+  "note": "4K dual audio, second mirror at shuttletv.me.",
+  "pick": false
+ },
+ {
+  "id": "sweetfox",
+  "name": "SweetFox",
+  "url": "https://sweetfox.st/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Dual audio",
+   "Subs"
+  ],
+  "note": "4K dual audio; alternates at 111flix.net.",
+  "pick": false
+ },
+ {
+  "id": "flystream",
+  "name": "FlyStream",
+  "url": "https://flystream.net/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Dual audio",
+   "Subs"
+  ],
+  "note": "4K dual audio, also ships Android and iOS apps.",
+  "pick": false
+ },
+ {
+  "id": "cinelite",
+  "name": "CineLite",
+  "url": "https://cinelite.st/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Dual audio"
+  ],
+  "note": "Lightweight 4K site; status updates at rentry.co/cinelite.",
+  "pick": false
+ },
+ {
+  "id": "vivarium",
+  "name": "Vivarium",
+  "url": "https://vivarium.st/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Dual audio",
+   "Subs"
+  ],
+  "note": "4K dual audio; mirrors at sinya.st.",
+  "pick": false
+ },
+ {
+  "id": "arrowtv",
+  "name": "ArrowTV",
+  "url": "https://arrowtv.net/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Dual audio",
+   "Subs"
+  ],
+  "note": "4K dual audio; mirror at arrowthv.st.",
+  "pick": false
+ },
+ {
+  "id": "cinejoy",
+  "name": "Cinejoy",
+  "url": "https://cinejoy.pk/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Dual audio",
+   "Subs"
+  ],
+  "note": "4K dual audio with external subtitles.",
+  "pick": false
+ },
+ {
+  "id": "movy",
+  "name": "Movy",
+  "url": "https://www.movy.sx/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Dual audio",
+   "Subs"
+  ],
+  "note": "4K dual audio; mirror at racz.to.",
+  "pick": false
+ },
+ {
+  "id": "moanatv",
+  "name": "MoanaTV",
+  "url": "https://moanatv.live/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Dual audio",
+   "Subs"
+  ],
+  "note": "4K dual audio; status at rentry.co/moanatv.",
+  "pick": false
+ },
+ {
+  "id": "reelix",
+  "name": "Reelix",
+  "url": "https://reelix.ac/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Subs"
+  ],
+  "note": "4K with external subs; mirror at coreflix.tv.",
+  "pick": false
+ },
+ {
+  "id": "rivestream",
+  "name": "RiveStream",
+  "url": "https://www.rivestream.app/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Dual audio",
+   "Subs",
+   "Live TV"
+  ],
+  "note": "One app for movies, TV, K-drama and IPTV.",
+  "pick": true
+ },
+ {
+  "id": "sleepy",
+  "name": "Sleepy",
+  "url": "https://sleepy.lat/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Subs",
+   "Popup-free"
+  ],
+  "note": "Popup and redirect free — rare for a 4K site.",
+  "pick": true
+ },
+ {
+  "id": "meowtv",
+  "name": "MeowTV",
+  "url": "https://meowtv.ru/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "1080p",
+   "Dual audio",
+   "Subs"
+  ],
+  "note": "1080p dual audio; mirror at flickystream.mov.",
+  "pick": false
+ },
+ {
+  "id": "flixer",
+  "name": "Flixer",
+  "url": "https://flixer.gd/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "1080p",
+   "Ad toggle"
+  ],
+  "note": "Minimal 1080p player with an ad toggle.",
+  "pick": false
+ },
+ {
+  "id": "nexa",
+  "name": "Nexa",
+  "url": "https://nexa.mov/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Popup-free"
+  ],
+  "note": "4K, no popups, also has phone apps.",
+  "pick": false
+ },
+ {
+  "id": "ghostflix",
+  "name": "Ghostflix",
+  "url": "https://ghostflix.st/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Dual audio",
+   "Subs"
+  ],
+  "note": "4K dual audio; mirrors at redflix.ac.",
+  "pick": false
+ },
+ {
+  "id": "dulo",
+  "name": "Dulo",
+  "url": "https://dulo.mov/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Subs"
+  ],
+  "note": "4K with external subtitles and an ad toggle.",
+  "pick": false
+ },
+ {
+  "id": "spacedom",
+  "name": "Spacedom",
+  "url": "https://spacedom.live/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Dual audio",
+   "Popup-free"
+  ],
+  "note": "Popup-free 4K dual audio.",
+  "pick": false
+ },
+ {
+  "id": "bingebang",
+  "name": "BingeBang",
+  "url": "https://bingebang.sx/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Subs"
+  ],
+  "note": "4K external subs; status at bingebang.club.",
+  "pick": false
+ },
+ {
+  "id": "chillflix",
+  "name": "Chillflix",
+  "url": "https://chillflix.lol/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Dual audio",
+   "Subs"
+  ],
+  "note": "4K dual audio; mirrors at toflix.co.",
+  "pick": false
+ },
+ {
+  "id": "way2movies",
+  "name": "Way2Movies",
+  "url": "https://way2movies.vip/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Dual audio",
+   "Subs"
+  ],
+  "note": "4K dual audio with several backup domains.",
+  "pick": false
+ },
+ {
+  "id": "watched",
+  "name": "Watched",
+  "url": "https://watched.cx/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Dual audio",
+   "Subs"
+  ],
+  "note": "Popup-free 4K dual audio player.",
+  "pick": false
+ },
+ {
+  "id": "lightflix",
+  "name": "Lightflix",
+  "url": "https://lightflix.app/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Dual audio",
+   "Subs"
+  ],
+  "note": "4K dual audio; mirror at afterdusk.app.",
+  "pick": false
+ },
+ {
+  "id": "bingr",
+  "name": "Bingr",
+  "url": "https://bingr.st/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Dual audio",
+   "Subs"
+  ],
+  "note": "4K dual audio; mirror at snugtv.one.",
+  "pick": false
+ },
+ {
+  "id": "reeflix",
+  "name": "Reeflix",
+  "url": "https://reeflix.st/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Dual audio",
+   "Subs"
+  ],
+  "note": "4K dual audio; mirror list at rentry.co/reeflix.",
+  "pick": false
+ },
+ {
+  "id": "m-zone",
+  "name": "M-Zone",
+  "url": "https://m-zone.cc/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "1080p",
+   "Dual audio"
+  ],
+  "note": "Popup-free 1080p, dual audio.",
+  "pick": false
+ },
+ {
+  "id": "thugtv",
+  "name": "ThugTV",
+  "url": "https://thugtv.st/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Dual audio"
+  ],
+  "note": "4K dual audio, Telegram status channel.",
+  "pick": false
+ },
+ {
+  "id": "koddo",
+  "name": "Koddo",
+  "url": "https://koddo.to/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Dual audio",
+   "Subs"
+  ],
+  "note": "4K dual audio with external subs.",
+  "pick": false
+ },
+ {
+  "id": "tonitrus",
+  "name": "Tonitrus",
+  "url": "https://tonitrus.online/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Subs",
+   "Popup-free"
+  ],
+  "note": "Popup-free 4K; live status page on site.",
+  "pick": false
+ },
+ {
+  "id": "moonflix",
+  "name": "Moonflix",
+  "url": "https://moonflix.website/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "1080p",
+   "Dual audio"
+  ],
+  "note": "1080p dual audio, popup-free.",
+  "pick": false
+ },
+ {
+  "id": "daoban",
+  "name": "Daoban",
+  "url": "https://daoban.lol/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Dual audio",
+   "Subs"
+  ],
+  "note": "4K dual audio, popup-free.",
+  "pick": false
+ },
+ {
+  "id": "cinema-bz",
+  "name": "Cinema BZ",
+  "url": "https://cinema.army/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "1080p",
+   "Dual audio"
+  ],
+  "note": "Simple 1080p dual-audio site.",
+  "pick": false
+ },
+ {
+  "id": "rivo",
+  "name": "RIVO",
+  "url": "https://rivo.st/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "1080p",
+   "Dual audio",
+   "Popup-free"
+  ],
+  "note": "Popup-free 1080p dual audio.",
+  "pick": false
+ },
+ {
+  "id": "taroflix",
+  "name": "TaroFlix",
+  "url": "https://taroflix.net/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Dual audio"
+  ],
+  "note": "4K dual audio; mirror at cinetaro.to.",
+  "pick": false
+ },
+ {
+  "id": "reelby",
+  "name": "Reelby",
+  "url": "https://reelby.st/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Subs",
+   "Popup-free"
+  ],
+  "note": "Popup-free 4K with external subs.",
+  "pick": false
+ },
+ {
+  "id": "subzero",
+  "name": "SubZero",
+  "url": "https://subzero.pw/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Dual audio",
+   "Popup-free"
+  ],
+  "note": "4K dual audio, no popups.",
+  "pick": false
+ },
+ {
+  "id": "zenox",
+  "name": "Zenox",
+  "url": "https://zenox.lol/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Dual audio",
+   "Subs"
+  ],
+  "note": "4K dual audio; Discord status updates.",
+  "pick": false
+ },
+ {
+  "id": "4movie",
+  "name": "4Movie",
+  "url": "https://4movie.in/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "1080p",
+   "Dual audio",
+   "Subs"
+  ],
+  "note": "1080p dual audio with an ad toggle.",
+  "pick": false
+ },
+ {
+  "id": "zxcstream",
+  "name": "ZXCSTREAM",
+  "url": "https://zxcstream.com/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Subs",
+   "Popup-free"
+  ],
+  "note": "Popup-free 4K streaming.",
+  "pick": false
+ },
+ {
+  "id": "cinemaos",
+  "name": "CinemaOS",
+  "url": "https://cinemaos.live/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Dual audio",
+   "Subs"
+  ],
+  "note": "4K dual audio; several fallbacks at cinemaos.tech.",
+  "pick": false
+ },
+ {
+  "id": "stellar",
+  "name": "Stellar",
+  "url": "https://stellar.rip/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Subs",
+   "Popup-free"
+  ],
+  "note": "Popup-free 4K with external subs.",
+  "pick": false
+ },
+ {
+  "id": "kaizoku",
+  "name": "Kaizoku",
+  "url": "https://kaizoku.site/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Dual audio",
+   "Popup-free"
+  ],
+  "note": "Popup-free 4K dual audio.",
+  "pick": false
+ },
+ {
+  "id": "vidplay",
+  "name": "VidPlay",
+  "url": "https://vidplay.to/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "1080p",
+   "Subs",
+   "Popup-free"
+  ],
+  "note": "No popups, 1080p with external subs.",
+  "pick": false
+ },
+ {
+  "id": "hivex",
+  "name": "HiveX",
+  "url": "https://hivex.stream/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Dual audio",
+   "Subs"
+  ],
+  "note": "4K dual audio with an ad toggle.",
+  "pick": false
+ },
+ {
+  "id": "willow",
+  "name": "Willow",
+  "url": "https://willowmovies.com/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "1080p"
+  ],
+  "note": "1080p with a community 4K guide.",
+  "pick": false
+ },
+ {
+  "id": "cinebros",
+  "name": "CineBros",
+  "url": "https://cinebros.net/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "1080p",
+   "Dual audio",
+   "Subs"
+  ],
+  "note": "1080p dual audio, popup-free.",
+  "pick": false
+ },
+ {
+  "id": "mapple",
+  "name": "Mapple",
+  "url": "https://mapple.fun/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Subs"
+  ],
+  "note": "4K external subs, Telegram updates.",
+  "pick": false
+ },
+ {
+  "id": "movienerds",
+  "name": "MovieNerds",
+  "url": "https://movienerds.site/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "1080p",
+   "Dual audio",
+   "Popup-free"
+  ],
+  "note": "Popup-free 1080p dual audio.",
+  "pick": false
+ },
+ {
+  "id": "nova",
+  "name": "NOVA",
+  "url": "https://novahd.cc/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "1080p",
+   "Dual audio",
+   "Popup-free"
+  ],
+  "note": "Popup-free 1080p dual audio.",
+  "pick": false
+ },
+ {
+  "id": "youplex",
+  "name": "Youplex",
+  "url": "https://youplex.site/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "1080p",
+   "Dual audio"
+  ],
+  "note": "1080p dual audio site.",
+  "pick": false
+ },
+ {
+  "id": "basement",
+  "name": "Basement",
+  "url": "https://basement.rest/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Dual audio",
+   "Subs",
+   "Popup-free"
+  ],
+  "note": "P-Stream fork with configurable sources.",
+  "pick": true
+ },
+ {
+  "id": "aether",
+  "name": "Aether",
+  "url": "https://aether.st/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Dual audio",
+   "Subs",
+   "Popup-free"
+  ],
+  "note": "Popular P-Stream fork with status page and mirrors.",
+  "pick": true
+ },
+ {
+  "id": "kstream",
+  "name": "kstream",
+  "url": "https://kdesa.stream/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "1080p",
+   "Dual audio",
+   "Subs"
+  ],
+  "note": "Movie-web style UI, mirror at kdesa.app.",
+  "pick": false
+ },
+ {
+  "id": "cinefork",
+  "name": "Cinefork",
+  "url": "https://cinefork.net/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "1080p",
+   "Dual audio",
+   "Subs",
+   "Popup-free"
+  ],
+  "note": "Popup-free P-Stream fork.",
+  "pick": false
+ },
+ {
+  "id": "streamwatch",
+  "name": "StreamWatch",
+  "url": "https://streamwatch.online/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "1080p",
+   "Subs",
+   "Open source"
+  ],
+  "note": "Open-source P-Stream client.",
+  "pick": false
+ },
+ {
+  "id": "cno",
+  "name": "Cno",
+  "url": "https://cno.to/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Subs",
+   "Popup-free"
+  ],
+  "note": "Single fast server, popup-free; beta at beta.cno.to.",
+  "pick": true
+ },
+ {
+  "id": "le-movie",
+  "name": "LE MOVIE",
+  "url": "https://lemovie.site/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Dual audio"
+  ],
+  "note": "4K dual audio, one player.",
+  "pick": false
+ },
+ {
+  "id": "bikiniflix",
+  "name": "Bikiniflix",
+  "url": "https://bikiniflix.xyz/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Dual audio",
+   "Subs"
+  ],
+  "note": "4K dual audio with external subs.",
+  "pick": false
+ },
+ {
+  "id": "nepu",
+  "name": "NEPU",
+  "url": "https://nepu.io/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Subs"
+  ],
+  "note": "Dedicated 4K server with status page.",
+  "pick": false
+ },
+ {
+  "id": "ee3",
+  "name": "EE3",
+  "url": "https://ee3.me/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "1080p",
+   "Sign-up"
+  ],
+  "note": "Invite-style site; codes mpgh / 1hack.",
+  "pick": false
+ },
+ {
+  "id": "pressplay",
+  "name": "PressPlay",
+  "url": "https://pressplayz.top/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "1080p",
+   "Subs"
+  ],
+  "note": "Simple 1080p player.",
+  "pick": false
+ },
+ {
+  "id": "showbox",
+  "name": "ShowBox",
+  "url": "https://www.showbox.media/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Dual audio",
+   "Subs"
+  ],
+  "note": "Needs a throwaway account, but solid 4K.",
+  "pick": false
+ },
+ {
+  "id": "azmovies",
+  "name": "AZMovies",
+  "url": "https://azmovies.to/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "1080p",
+   "Subs"
+  ],
+  "note": "Long-running movie archive.",
+  "pick": false
+ },
+ {
+  "id": "ridomovies",
+  "name": "RidoMovies",
+  "url": "https://ridomovie.to/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "1080p",
+   "Subs"
+  ],
+  "note": "1080p movies with external subs.",
+  "pick": false
+ },
+ {
+  "id": "onionplay",
+  "name": "OnionPlay",
+  "url": "https://onionplay.ae/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "1080p"
+  ],
+  "note": "Choose the dedicated player first.",
+  "pick": false
+ },
+ {
+  "id": "m4uhd",
+  "name": "M4uHD",
+  "url": "https://m4uhd.vip/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "1080p"
+  ],
+  "note": "Old-school 1080p site with clones listed on rentry.",
+  "pick": false
+ },
+ {
+  "id": "fsharetv",
+  "name": "FshareTV",
+  "url": "https://fsharetv.co/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "1080p"
+  ],
+  "note": "Plain 1080p catalogue.",
+  "pick": false
+ },
+ {
+  "id": "primewire",
+  "name": "PrimeWire",
+  "url": "https://www.primewire.mov/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "1080p",
+   "Third-party hosts"
+  ],
+  "note": "Huge catalogue, mixed hosts; status at primewire.nexus.",
+  "pick": false
+ },
+ {
+  "id": "lookmovie",
+  "name": "LookMovie",
+  "url": "https://lookmovie2.to/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "480p",
+   "Subs"
+  ],
+  "note": "Big library, 480p, no account needed.",
+  "pick": false
+ },
+ {
+  "id": "moviebox",
+  "name": "MovieBox",
+  "url": "https://moviebox.co/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "1080p"
+  ],
+  "note": "1080p with several mirrors.",
+  "pick": false
+ },
+ {
+  "id": "yesmovies",
+  "name": "YesMovies",
+  "url": "https://ww1.yesmovies.ag/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "720p"
+  ],
+  "note": "720p backup site.",
+  "pick": false
+ },
+ {
+  "id": "hollymoviehd",
+  "name": "HollyMovieHD",
+  "url": "https://hollymoviehd.cc/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "1080p"
+  ],
+  "note": "1080p with extra mirrors.",
+  "pick": false
+ },
+ {
+  "id": "az-series",
+  "name": "AZ Series",
+  "url": "https://azseries.org/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "1080p",
+   "Third-party hosts"
+  ],
+  "note": "TV-first companion to AZMovies.",
+  "pick": false
+ },
+ {
+  "id": "best-series",
+  "name": "Best Series",
+  "url": "https://topsrs.day/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "1080p",
+   "Third-party hosts"
+  ],
+  "note": "TV series with multiple hosts; bstsrs.in is dead.",
+  "pick": false
+ },
+ {
+  "id": "noxx",
+  "name": "NOXX",
+  "url": "https://noxx.gg/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "1080p",
+   "Third-party hosts"
+  ],
+  "note": "TV-focused player.",
+  "pick": false
+ },
+ {
+  "id": "zetmoon",
+  "name": "ZetMoon",
+  "url": "https://zetmoon.live/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Many sources",
+   "Popup-free"
+  ],
+  "note": "39 selectable sources, popup-free.",
+  "pick": true
+ },
+ {
+  "id": "vylatube",
+  "name": "VylaTube",
+  "url": "https://yt.vyla.cc/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Many sources"
+  ],
+  "note": "66 sources — the biggest switchboard here.",
+  "pick": false
+ },
+ {
+  "id": "hydrahd",
+  "name": "HydraHD",
+  "url": "https://hydrahd.gd/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "4K",
+   "Many sources"
+  ],
+  "note": "13+ sources with a status page.",
+  "pick": false
+ },
+ {
+  "id": "hdtoday",
+  "name": "HDToday",
+  "url": "https://hdtoday.com.tr/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "1080p",
+   "Many sources"
+  ],
+  "note": "38 sources, familiar HDToday UI.",
+  "pick": false
+ },
+ {
+  "id": "cineshine",
+  "name": "Cineshine",
+  "url": "https://cineshine.org/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "1080p",
+   "Many sources"
+  ],
+  "note": "38 sources, popup-free.",
+  "pick": false
+ },
+ {
+  "id": "milkbox",
+  "name": "MilkBox",
+  "url": "https://milkbox.fyi/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "1080p",
+   "Many sources"
+  ],
+  "note": "40 sources in a tidy grid.",
+  "pick": false
+ },
+ {
+  "id": "ev01",
+  "name": "Ev01",
+  "url": "https://ev01.ws/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "1080p",
+   "Many sources"
+  ],
+  "note": "54 sources for hard-to-find titles.",
+  "pick": false
+ },
+ {
+  "id": "watchorbit",
+  "name": "WatchOrbit",
+  "url": "https://watchorbit.me/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "1080p",
+   "Many sources"
+  ],
+  "note": "51 sources with a modern player.",
+  "pick": false
+ },
+ {
+  "id": "duafile",
+  "name": "DuaFile",
+  "url": "https://duafile.com/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "1080p",
+   "Many sources",
+   "Downloads"
+  ],
+  "note": "57 sources plus download links.",
+  "pick": false
+ },
+ {
+  "id": "primeshows",
+  "name": "Primeshows",
+  "url": "https://www.primeshows.org/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "1080p",
+   "Many sources"
+  ],
+  "note": "9 sources, ad toggle, TV-first.",
+  "pick": false
+ },
+ {
+  "id": "pawflix",
+  "name": "Pawflix",
+  "url": "https://pawflix.foo.ng/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "1080p",
+   "Many sources",
+   "Discord invite"
+  ],
+  "note": "41 sources; Discord invite for access.",
+  "pick": false
+ },
+ {
+  "id": "cinebytv",
+  "name": "CinebyTV",
+  "url": "https://cinebytv.com/",
+  "cat": "movies",
+  "platform": "web",
+  "tags": [
+   "1080p",
+   "Many sources"
+  ],
+  "note": "16-source player with a clean UI.",
+  "pick": false
+ },
+ {
+  "id": "miruro",
+  "name": "Miruro",
+  "url": "https://miruro.to/",
+  "cat": "anime",
+  "platform": "web",
+  "tags": [
+   "Subs",
+   "Dub",
+   "4K",
+   "Auto-next"
+  ],
+  "note": "Best all-round anime site; status at status.miruro.com.",
+  "pick": true
+ },
+ {
+  "id": "ani-pm",
+  "name": "Ani.pm",
+  "url": "https://anipm.pk/",
+  "cat": "anime",
+  "platform": "web",
+  "tags": [
+   "Subs",
+   "Dub",
+   "4K"
+  ],
+  "note": "Fast player, many mirror domains.",
+  "pick": true
+ },
+ {
+  "id": "re-anime",
+  "name": "Re:ANIME",
+  "url": "https://reanime.cz/",
+  "cat": "anime",
+  "platform": "web",
+  "tags": [
+   "Subs",
+   "Dub",
+   "Auto-next"
+  ],
+  "note": "Polished player; index at reindex.to.",
+  "pick": true
+ },
+ {
+  "id": "kickassanime",
+  "name": "KickAssAnime",
+  "url": "https://kaa.lt/",
+  "cat": "anime",
+  "platform": "web",
+  "tags": [
+   "Subs",
+   "Dub",
+   "Auto-next"
+  ],
+  "note": "Reliable sub/dub with auto-next.",
+  "pick": false
+ },
+ {
+  "id": "gotaku",
+  "name": "Gotaku",
+  "url": "https://gotaku.to/",
+  "cat": "anime",
+  "platform": "web",
+  "tags": [
+   "Subs",
+   "Dub",
+   "Auto-next"
+  ],
+  "note": "Plenty of mirrors at igotaku.to.",
+  "pick": false
+ },
+ {
+  "id": "mkissa",
+  "name": "MKissa",
+  "url": "https://mkissa.to/",
+  "cat": "anime",
+  "platform": "web",
+  "tags": [
+   "Subs",
+   "Dub"
+  ],
+  "note": "Sub and dub, neat catalogue.",
+  "pick": false
+ },
+ {
+  "id": "animex",
+  "name": "AnimeX",
+  "url": "https://animex.one/",
+  "cat": "anime",
+  "platform": "web",
+  "tags": [
+   "Subs",
+   "Dub",
+   "Auto-next"
+  ],
+  "note": "Modern UI, auto-next.",
+  "pick": false
+ },
+ {
+  "id": "anilight",
+  "name": "AniLight",
+  "url": "https://anilight.live/",
+  "cat": "anime",
+  "platform": "web",
+  "tags": [
+   "Subs",
+   "Dub",
+   "Auto-next"
+  ],
+  "note": "Lightweight anime player.",
+  "pick": false
+ },
+ {
+  "id": "nekowatch",
+  "name": "NekoWatch",
+  "url": "https://nekowatch.xyz/",
+  "cat": "anime",
+  "platform": "web",
+  "tags": [
+   "Subs",
+   "Dub",
+   "Auto-next"
+  ],
+  "note": "Sub/dub with a queue.",
+  "pick": false
+ },
+ {
+  "id": "anistream",
+  "name": "Anistream",
+  "url": "https://anistream.one/",
+  "cat": "anime",
+  "platform": "web",
+  "tags": [
+   "Subs",
+   "Dub",
+   "Auto-next"
+  ],
+  "note": "Simple 1080p anime site.",
+  "pick": false
+ },
+ {
+  "id": "weebtube",
+  "name": "WeebTube",
+  "url": "https://weebtube.cc/",
+  "cat": "anime",
+  "platform": "web",
+  "tags": [
+   "Subs",
+   "Dub",
+   "Auto-next"
+  ],
+  "note": "Anime-first layout, auto-next.",
+  "pick": false
+ },
+ {
+  "id": "justanime",
+  "name": "JustAnime",
+  "url": "https://justanime.to/",
+  "cat": "anime",
+  "platform": "web",
+  "tags": [
+   "Subs",
+   "Dub",
+   "Auto-next"
+  ],
+  "note": "Clean catalogue; mirrors at projectjust.xyz.",
+  "pick": false
+ },
+ {
+  "id": "anime-nexus",
+  "name": "Anime Nexus",
+  "url": "https://anime.nexus/",
+  "cat": "anime",
+  "platform": "web",
+  "tags": [
+   "Subs",
+   "Dub",
+   "Auto-next"
+  ],
+  "note": "Fast player from the AniList community.",
+  "pick": false
+ },
+ {
+  "id": "kuroko",
+  "name": "Kuroko",
+  "url": "https://kuroko.cc/",
+  "cat": "anime",
+  "platform": "web",
+  "tags": [
+   "Subs",
+   "Dub",
+   "Auto-next"
+  ],
+  "note": "Good catalogue for seasonal shows.",
+  "pick": false
+ },
+ {
+  "id": "animepahe",
+  "name": "AnimePahe",
+  "url": "https://animepahe.pw/",
+  "cat": "anime",
+  "platform": "web",
+  "tags": [
+   "Hard subs",
+   "Dub",
+   "Downloads"
+  ],
+  "note": "Classic site with downloads; Cloudflare-gated.",
+  "pick": false
+ },
+ {
+  "id": "anizone",
+  "name": "AniZone",
+  "url": "https://anizone.to/",
+  "cat": "anime",
+  "platform": "web",
+  "tags": [
+   "Subs"
+  ],
+  "note": "Subs only, quick player.",
+  "pick": false
+ },
+ {
+  "id": "lunar",
+  "name": "Lunar",
+  "url": "https://lunarx.to/",
+  "cat": "anime",
+  "platform": "web",
+  "tags": [
+   "Subs",
+   "Dub"
+  ],
+  "note": "Sub/dub with Telegram updates.",
+  "pick": false
+ },
+ {
+  "id": "anichan",
+  "name": "AniChan",
+  "url": "https://anichan.to/",
+  "cat": "anime",
+  "platform": "web",
+  "tags": [
+   "Subs",
+   "Dub"
+  ],
+  "note": "Smaller but consistent library.",
+  "pick": false
+ },
+ {
+  "id": "yumezone",
+  "name": "YumeZone",
+  "url": "https://yumezone.live/",
+  "cat": "anime",
+  "platform": "web",
+  "tags": [
+   "Subs",
+   "Dub",
+   "Auto-next"
+  ],
+  "note": "Hard and soft subs with dub.",
+  "pick": false
+ },
+ {
+  "id": "animetvplus",
+  "name": "AnimeTVplus",
+  "url": "https://animetvplus.xyz/",
+  "cat": "anime",
+  "platform": "web",
+  "tags": [
+   "Subs",
+   "Dub"
+  ],
+  "note": "Sub/dub with mirror AniHost.",
+  "pick": false
+ },
+ {
+  "id": "2dhive",
+  "name": "2Dhive",
+  "url": "https://2dhive.com/",
+  "cat": "anime",
+  "platform": "web",
+  "tags": [
+   "Subs",
+   "Dub"
+  ],
+  "note": "Clean 2D-themed player.",
+  "pick": false
+ },
+ {
+  "id": "tsukuyomi",
+  "name": "Tsukuyomi",
+  "url": "https://tsukuyomi.tv/",
+  "cat": "anime",
+  "platform": "web",
+  "tags": [
+   "Subs",
+   "Dub",
+   "Auto-next"
+  ],
+  "note": "Auto-next with Discord community.",
+  "pick": false
+ },
+ {
+  "id": "shonen",
+  "name": "Shonen",
+  "url": "https://shonen.to/",
+  "cat": "anime",
+  "platform": "web",
+  "tags": [
+   "Subs",
+   "Dub",
+   "Auto-next"
+  ],
+  "note": "Shonen-focused catalogue.",
+  "pick": false
+ },
+ {
+  "id": "tatakai",
+  "name": "Tatakai",
+  "url": "https://tatakai.me/",
+  "cat": "anime",
+  "platform": "web",
+  "tags": [
+   "Subs",
+   "Dub"
+  ],
+  "note": "Extension-based catalogue on the web.",
+  "pick": false
+ },
+ {
+  "id": "animeonsen",
+  "name": "AnimeOnsen",
+  "url": "https://animeonsen.xyz/",
+  "cat": "anime",
+  "platform": "web",
+  "tags": [
+   "Subs",
+   "720p"
+  ],
+  "note": "Old-school 720p player.",
+  "pick": false
+ },
+ {
+  "id": "yomi",
+  "name": "Yomi",
+  "url": "https://yomi.to/",
+  "cat": "anime",
+  "platform": "web",
+  "tags": [
+   "Subs",
+   "Dub",
+   "Auto-next"
+  ],
+  "note": "Sub/dub with mirror sakusaku.to.",
+  "pick": false
+ },
+ {
+  "id": "zenbu",
+  "name": "Zenbu",
+  "url": "https://zen-bu.cc/",
+  "cat": "anime",
+  "platform": "web",
+  "tags": [
+   "Subs",
+   "Dub",
+   "Auto-next"
+  ],
+  "note": "Auto-next sub/dub site.",
+  "pick": false
+ },
+ {
+  "id": "9anime",
+  "name": "9anime",
+  "url": "https://9animstv.to/",
+  "cat": "anime",
+  "platform": "web",
+  "tags": [
+   "Subs",
+   "Dub"
+  ],
+  "note": "One of many current 9anime mirrors.",
+  "pick": false
+ },
+ {
+  "id": "everythingmoe",
+  "name": "EverythingMoe",
+  "url": "https://everythingmoe.com/",
+  "cat": "anime",
+  "platform": "web",
+  "tags": [
+   "Index",
+   "Apps",
+   "Drama"
+  ],
+  "note": "The best anime site and app index; also covers drama.",
+  "pick": true
+ },
+ {
+  "id": "wotaku",
+  "name": "Wotaku",
+  "url": "https://wotaku.wiki/websites",
+  "cat": "anime",
+  "platform": "web",
+  "tags": [
+   "Index",
+   "Downloads",
+   "Software"
+  ],
+  "note": "Anime index with a download tab and extension guides.",
+  "pick": false
+ },
+ {
+  "id": "the-index",
+  "name": "The Index",
+  "url": "https://theindex.moe/library/anime",
+  "cat": "anime",
+  "platform": "web",
+  "tags": [
+   "Index",
+   "Reviews",
+   "DDL"
+  ],
+  "note": "Detailed pros/cons for every anime site.",
+  "pick": false
+ },
+ {
+  "id": "justindex",
+  "name": "JustIndex",
+  "url": "https://justindex.cc/",
+  "cat": "anime",
+  "platform": "web",
+  "tags": [
+   "Index",
+   "App list"
+  ],
+  "note": "Cleanest modern anime index; mirrors at projectjust.xyz.",
+  "pick": true
+ },
+ {
+  "id": "kuroiru",
+  "name": "Kuroiru",
+  "url": "https://kuroiru.co/",
+  "cat": "anime",
+  "platform": "web",
+  "tags": [
+   "Search"
+  ],
+  "note": "Multi-site anime search engine.",
+  "pick": false
+ },
+ {
+  "id": "animexin",
+  "name": "AnimeXin",
+  "url": "https://animexin.dev/",
+  "cat": "anime",
+  "platform": "web",
+  "tags": [
+   "Donghua",
+   "Subs"
+  ],
+  "note": "Donghua with English subs.",
+  "pick": false
+ },
+ {
+  "id": "lucifer-donghua",
+  "name": "Lucifer Donghua",
+  "url": "https://luciferdonghua.in/",
+  "cat": "anime",
+  "platform": "web",
+  "tags": [
+   "Donghua",
+   "Subs"
+  ],
+  "note": "Big donghua library.",
+  "pick": false
+ },
+ {
+  "id": "donghuastream",
+  "name": "DonghuaStream",
+  "url": "https://donghuastream.org/",
+  "cat": "anime",
+  "platform": "web",
+  "tags": [
+   "Donghua",
+   "Subs"
+  ],
+  "note": "Chinese animation streaming.",
+  "pick": false
+ },
+ {
+  "id": "anidl",
+  "name": "AniDL",
+  "url": "https://anidl.org/",
+  "cat": "downloads",
+  "platform": "web",
+  "tags": [
+   "Batch DL",
+   "No ads",
+   "1080p"
+  ],
+  "note": "No-ad anime downloads with batches.",
+  "pick": true
+ },
+ {
+  "id": "animetosho",
+  "name": "AnimeTosho",
+  "url": "https://animetosho.org/",
+  "cat": "downloads",
+  "platform": "web",
+  "tags": [
+   "DDL",
+   "Torrent",
+   "Subs"
+  ],
+  "note": "Mirrors public trackers and attaches subs/mediainfo.",
+  "pick": true
+ },
+ {
+  "id": "beatrice-raws",
+  "name": "Beatrice Raws",
+  "url": "https://beatrice-raws.org/",
+  "cat": "downloads",
+  "platform": "web",
+  "tags": [
+   "Raws",
+   "Batch DL"
+  ],
+  "note": "High-quality raw releases.",
+  "pick": false
+ },
+ {
+  "id": "kayoanime",
+  "name": "Kayoanime",
+  "url": "https://kayoanime.com/",
+  "cat": "downloads",
+  "platform": "web",
+  "tags": [
+   "Batch DL",
+   "1080p"
+  ],
+  "note": "Batch packs in 1080p.",
+  "pick": false
+ },
+ {
+  "id": "noobsubs",
+  "name": "NoobSubs",
+  "url": "https://noobftp1.noobsubs.com/",
+  "cat": "downloads",
+  "platform": "web",
+  "tags": [
+   "Batch DL"
+  ],
+  "note": "Long-running direct-download FTP mirror.",
+  "pick": false
+ },
+ {
+  "id": "otakuness",
+  "name": "Otakuness",
+  "url": "https://otakuness.top/",
+  "cat": "downloads",
+  "platform": "web",
+  "tags": [
+   "DDL",
+   "1080p"
+  ],
+  "note": "Nyaa-backed DDL service.",
+  "pick": false
+ },
+ {
+  "id": "tokyo-toshokan",
+  "name": "Tokyo Toshokan",
+  "url": "https://www.tokyotosho.info/",
+  "cat": "downloads",
+  "platform": "web",
+  "tags": [
+   "Torrent",
+   "DDL"
+  ],
+  "note": "Old-school tracker and DDL search.",
+  "pick": false
+ },
+ {
+  "id": "animeout",
+  "name": "AnimeOut",
+  "url": "https://animeout.xyz/",
+  "cat": "downloads",
+  "platform": "web",
+  "tags": [
+   "Batch DL",
+   "1080p"
+  ],
+  "note": "Batch downloads; Cloudflare-gated.",
+  "pick": false
+ },
+ {
+  "id": "nibl",
+  "name": "nibl",
+  "url": "https://nibl.co.uk/",
+  "cat": "downloads",
+  "platform": "web",
+  "tags": [
+   "IRC",
+   "XDCC"
+  ],
+  "note": "IRC XDCC bot index.",
+  "pick": false
+ },
+ {
+  "id": "kisskh",
+  "name": "KissKH",
+  "url": "https://kisskh.co/",
+  "cat": "drama",
+  "platform": "web",
+  "tags": [
+   "Subs",
+   "Dub",
+   "Asian"
+  ],
+  "note": "Huge K/C/J drama library; mirrors rotate.",
+  "pick": true
+ },
+ {
+  "id": "dramahq",
+  "name": "DramaHQ",
+  "url": "https://dramahq.tv/",
+  "cat": "drama",
+  "platform": "web",
+  "tags": [
+   "Subs"
+  ],
+  "note": "Fast Asian drama player.",
+  "pick": false
+ },
+ {
+  "id": "kissbae",
+  "name": "KissBae",
+  "url": "https://kissbae.com/",
+  "cat": "drama",
+  "platform": "web",
+  "tags": [
+   "Subs"
+  ],
+  "note": "KissKH alternative.",
+  "pick": false
+ },
+ {
+  "id": "dramanice",
+  "name": "DramaNice",
+  "url": "https://dramanice.boo/",
+  "cat": "drama",
+  "platform": "web",
+  "tags": [
+   "Subs"
+  ],
+  "note": "Ongoing dramas with subs.",
+  "pick": false
+ },
+ {
+  "id": "myasiantv",
+  "name": "MyAsianTV",
+  "url": "https://myasiantv.com.bz/",
+  "cat": "drama",
+  "platform": "web",
+  "tags": [
+   "Subs"
+  ],
+  "note": "Large Asian drama catalogue.",
+  "pick": false
+ },
+ {
+  "id": "asiaflix",
+  "name": "AsiaFlix",
+  "url": "https://asiaflix.net/",
+  "cat": "drama",
+  "platform": "web",
+  "tags": [
+   "Subs"
+  ],
+  "note": "Movies and drama from across Asia.",
+  "pick": false
+ },
+ {
+  "id": "goplay",
+  "name": "GoPlay",
+  "url": "https://goplay.su/",
+  "cat": "drama",
+  "platform": "web",
+  "tags": [
+   "Subs",
+   "VPN"
+  ],
+  "note": "Wide catalogue; new domains are posted on Discord.",
+  "pick": false
+ },
+ {
+  "id": "vidbox",
+  "name": "Vidbox",
+  "url": "https://vidbox.wtf/asian-drama",
+  "cat": "drama",
+  "platform": "web",
+  "tags": [
+   "Subs"
+  ],
+  "note": "Drama section of Vidbox.",
+  "pick": false
+ },
+ {
+  "id": "asiancrush",
+  "name": "AsianCrush",
+  "url": "https://www.asiancrush.com/",
+  "cat": "drama",
+  "platform": "web",
+  "tags": [
+   "Subs",
+   "Free with ads"
+  ],
+  "note": "Legal-ish free tier with ads.",
+  "pick": false
+ },
+ {
+  "id": "ondemandchina",
+  "name": "OnDemandChina",
+  "url": "https://www.ondemandchina.com/",
+  "cat": "drama",
+  "platform": "web",
+  "tags": [
+   "Subs"
+  ],
+  "note": "Chinese films and series.",
+  "pick": false
+ },
+ {
+  "id": "einthusan",
+  "name": "Einthusan",
+  "url": "https://einthusan.tv/",
+  "cat": "drama",
+  "platform": "web",
+  "tags": [
+   "Indian",
+   "VPN"
+  ],
+  "note": "Indian cinema; VPN may be needed.",
+  "pick": false
+ },
+ {
+  "id": "dramafren",
+  "name": "DramaFren",
+  "url": "https://dramafren.org/",
+  "cat": "drama",
+  "platform": "web",
+  "tags": [
+   "Vertical drama",
+   "Mini-series"
+  ],
+  "note": "Short vertical dramas.",
+  "pick": false
+ },
+ {
+  "id": "tvchannellists",
+  "name": "TVChannelLists",
+  "url": "https://www.tvchannellists.com/",
+  "cat": "live",
+  "platform": "web",
+  "tags": [
+   "Index",
+   "EPG"
+  ],
+  "note": "Channel lists and schedules for IPTV setup.",
+  "pick": true
+ },
+ {
+  "id": "ntv",
+  "name": "NTV",
+  "url": "https://ntv.st/",
+  "cat": "live",
+  "platform": "web",
+  "tags": [
+   "Live TV",
+   "Sports",
+   "Aggregator"
+  ],
+  "note": "Big live TV and sports aggregator; mirror ntvx.link.",
+  "pick": true
+ },
+ {
+  "id": "daddylive",
+  "name": "DaddyLive",
+  "url": "https://thedaddy.li/",
+  "cat": "live",
+  "platform": "web",
+  "tags": [
+   "Live TV",
+   "Sports"
+  ],
+  "note": "Huge channel list, sports included.",
+  "pick": true
+ },
+ {
+  "id": "famelack",
+  "name": "Famelack",
+  "url": "https://famelack.com/",
+  "cat": "live",
+  "platform": "web",
+  "tags": [
+   "Live TV",
+   "Sports",
+   "Globe"
+  ],
+  "note": "Globe-style channel browser.",
+  "pick": false
+ },
+ {
+  "id": "easywebtv",
+  "name": "EasyWebTV",
+  "url": "https://zhangboheng.github.io/Easy-Web-TV-M3u8/",
+  "cat": "live",
+  "platform": "web",
+  "tags": [
+   "IPTV",
+   "M3U8"
+  ],
+  "note": "Open-source web IPTV player.",
+  "pick": false
+ },
+ {
+  "id": "iptv-web",
+  "name": "IPTV Web",
+  "url": "https://iptv-web.app/",
+  "cat": "live",
+  "platform": "web",
+  "tags": [
+   "IPTV",
+   "Live TV"
+  ],
+  "note": "Browser IPTV player.",
+  "pick": false
+ },
+ {
+  "id": "cinevid",
+  "name": "Cinevid",
+  "url": "https://cinevid.sbs/channels",
+  "cat": "live",
+  "platform": "web",
+  "tags": [
+   "Live TV",
+   "Sports"
+  ],
+  "note": "Channel grid with status page.",
+  "pick": false
+ },
+ {
+  "id": "kool-to",
+  "name": "kool.to",
+  "url": "https://kool.ws/",
+  "cat": "live",
+  "platform": "web",
+  "tags": [
+   "European",
+   "Live TV"
+  ],
+  "note": "European channels, several mirrors.",
+  "pick": false
+ },
+ {
+  "id": "huhu-to",
+  "name": "huhu.to",
+  "url": "https://huhu.to/",
+  "cat": "live",
+  "platform": "web",
+  "tags": [
+   "European",
+   "Live TV"
+  ],
+  "note": "European live TV.",
+  "pick": false
+ },
+ {
+  "id": "vavoo",
+  "name": "vavoo",
+  "url": "https://vavoo.to/",
+  "cat": "live",
+  "platform": "web",
+  "tags": [
+   "European",
+   "Live TV"
+  ],
+  "note": "European channel list.",
+  "pick": false
+ },
+ {
+  "id": "tvnow",
+  "name": "TVNow",
+  "url": "https://tvnow.st/",
+  "cat": "live",
+  "platform": "web",
+  "tags": [
+   "Live TV",
+   "Sports"
+  ],
+  "note": "General live TV.",
+  "pick": false
+ },
+ {
+  "id": "matchora",
+  "name": "Matchora",
+  "url": "https://matchora.st/channels",
+  "cat": "live",
+  "platform": "web",
+  "tags": [
+   "Sports",
+   "Live TV"
+  ],
+  "note": "Sports-first channel grid.",
+  "pick": false
+ },
+ {
+  "id": "xumo-play",
+  "name": "Xumo Play",
+  "url": "https://play.xumo.com/networks",
+  "cat": "live",
+  "platform": "web",
+  "tags": [
+   "US",
+   "Free with ads"
+  ],
+  "note": "Free US live channels.",
+  "pick": false
+ },
+ {
+  "id": "freetvgarden",
+  "name": "FreeTVGarden",
+  "url": "https://freetvgarden.com/",
+  "cat": "live",
+  "platform": "web",
+  "tags": [
+   "Live TV",
+   "Globe"
+  ],
+  "note": "Worldwide channel browser.",
+  "pick": false
+ },
+ {
+  "id": "pflix-live",
+  "name": "PFlix Live",
+  "url": "https://pflix.net/live",
+  "cat": "live",
+  "platform": "web",
+  "tags": [
+   "Live TV",
+   "Sports"
+  ],
+  "note": "Live section of PFlix.",
+  "pick": false
+ },
+ {
+  "id": "global-free-tv",
+  "name": "Global Free TV",
+  "url": "https://www.globalfreetv.com/",
+  "cat": "live",
+  "platform": "web",
+  "tags": [
+   "Live TV"
+  ],
+  "note": "Global channel list.",
+  "pick": false
+ },
+ {
+  "id": "vipotv",
+  "name": "VipoTV",
+  "url": "https://vipotv.com/",
+  "cat": "live",
+  "platform": "web",
+  "tags": [
+   "Sports",
+   "Live TV"
+  ],
+  "note": "Sports-heavy IPTV site.",
+  "pick": false
+ },
+ {
+  "id": "timstreams",
+  "name": "TimStreams",
+  "url": "https://tim-streams.com/",
+  "cat": "live",
+  "platform": "web",
+  "tags": [
+   "Sports",
+   "Live events"
+  ],
+  "note": "Event-first sports streams.",
+  "pick": true
+ },
+ {
+  "id": "streamcorner",
+  "name": "StreamCorner",
+  "url": "https://strmcrnr.st/",
+  "cat": "live",
+  "platform": "web",
+  "tags": [
+   "Sports",
+   "Live events"
+  ],
+  "note": "Reliable sports mirrors (streamcorner.foo).",
+  "pick": false
+ },
+ {
+  "id": "streamfree",
+  "name": "StreamFree",
+  "url": "https://strmfree.pk/",
+  "cat": "live",
+  "platform": "web",
+  "tags": [
+   "Sports",
+   "Live events"
+  ],
+  "note": "Sports streams with backups.",
+  "pick": false
+ },
+ {
+  "id": "sportsurge",
+  "name": "Sportsurge",
+  "url": "https://sportsurge.net/",
+  "cat": "live",
+  "platform": "web",
+  "tags": [
+   "Sports"
+  ],
+  "note": "Long-standing sports link hub.",
+  "pick": false
+ },
+ {
+  "id": "puffer",
+  "name": "Puffer",
+  "url": "https://puffer.stanford.edu/",
+  "cat": "live",
+  "platform": "web",
+  "tags": [
+   "US",
+   "Sign-up"
+  ],
+  "note": "Stanford research live TV, US only.",
+  "pick": false
+ },
+ {
+  "id": "tubi",
+  "name": "Tubi",
+  "url": "https://tubitv.com/",
+  "cat": "legal",
+  "platform": "web",
+  "tags": [
+   "Free with ads",
+   "Movies",
+   "TV"
+  ],
+  "note": "Big legal free library, no account needed.",
+  "pick": true
+ },
+ {
+  "id": "pluto-tv",
+  "name": "Pluto TV",
+  "url": "https://pluto.tv/",
+  "cat": "legal",
+  "platform": "web",
+  "tags": [
+   "Free with ads",
+   "Live TV"
+  ],
+  "note": "Free movies, TV and live channels.",
+  "pick": true
+ },
+ {
+  "id": "plex",
+  "name": "Plex",
+  "url": "https://watch.plex.tv/",
+  "cat": "legal",
+  "platform": "web",
+  "tags": [
+   "Free with ads",
+   "Movies",
+   "TV"
+  ],
+  "note": "Free streaming side of Plex.",
+  "pick": true
+ },
+ {
+  "id": "roku-channel",
+  "name": "Roku Channel",
+  "url": "https://therokuchannel.roku.com/",
+  "cat": "legal",
+  "platform": "web",
+  "tags": [
+   "US",
+   "Free with ads"
+  ],
+  "note": "Free US movies and TV.",
+  "pick": false
+ },
+ {
+  "id": "justwatch",
+  "name": "JustWatch",
+  "url": "https://www.justwatch.com/us?monetization_types=free",
+  "cat": "legal",
+  "platform": "web",
+  "tags": [
+   "Directory",
+   "Free with ads"
+  ],
+  "note": "Find what is legally free on your services.",
+  "pick": false
+ },
+ {
+  "id": "internet-archive",
+  "name": "Internet Archive",
+  "url": "https://archive.org/details/moviesandfilms",
+  "cat": "legal",
+  "platform": "web",
+  "tags": [
+   "Classics",
+   "Public domain"
+  ],
+  "note": "Classic and public-domain film archive.",
+  "pick": true
+ },
+ {
+  "id": "open-culture",
+  "name": "Open Culture",
+  "url": "https://www.openculture.com/freemoviesonline",
+  "cat": "legal",
+  "platform": "web",
+  "tags": [
+   "Classics",
+   "Free"
+  ],
+  "note": "Curated free film list.",
+  "pick": false
+ },
+ {
+  "id": "kanopy",
+  "name": "Kanopy",
+  "url": "https://kanopy.com/",
+  "cat": "legal",
+  "platform": "web",
+  "tags": [
+   "Library card",
+   "Movies"
+  ],
+  "note": "Free with a library card.",
+  "pick": false
+ },
+ {
+  "id": "hoopla",
+  "name": "Hoopla",
+  "url": "https://www.hoopladigital.com/",
+  "cat": "legal",
+  "platform": "web",
+  "tags": [
+   "Library card",
+   "Movies",
+   "TV"
+  ],
+  "note": "Library-card streaming.",
+  "pick": false
+ },
+ {
+  "id": "bbc-iplayer",
+  "name": "BBC iPlayer",
+  "url": "https://www.bbc.co.uk/iplayer",
+  "cat": "legal",
+  "platform": "web",
+  "tags": [
+   "UK",
+   "Free"
+  ],
+  "note": "UK licence fee service; VPN for abroad.",
+  "pick": false
+ },
+ {
+  "id": "7plus",
+  "name": "7plus",
+  "url": "https://7plus.com.au/",
+  "cat": "legal",
+  "platform": "web",
+  "tags": [
+   "AU",
+   "Free with ads"
+  ],
+  "note": "Australian free streaming.",
+  "pick": false
+ },
+ {
+  "id": "viki",
+  "name": "Viki",
+  "url": "https://www.viki.com/",
+  "cat": "legal",
+  "platform": "web",
+  "tags": [
+   "Subs",
+   "Asian drama"
+  ],
+  "note": "Legal Asian drama with excellent subs.",
+  "pick": false
+ },
+ {
+  "id": "arte",
+  "name": "ARTE",
+  "url": "https://www.arte.tv/en",
+  "cat": "legal",
+  "platform": "web",
+  "tags": [
+   "Free",
+   "Documentary"
+  ],
+  "note": "European public broadcaster, free films.",
+  "pick": false
+ },
+ {
+  "id": "filmzie",
+  "name": "Filmzie",
+  "url": "https://filmzie.com/",
+  "cat": "legal",
+  "platform": "web",
+  "tags": [
+   "Free with ads",
+   "Indie"
+  ],
+  "note": "Indie films, free with ads.",
+  "pick": false
+ },
+ {
+  "id": "official-youtube",
+  "name": "Official YouTube",
+  "url": "https://github.com/SuperAB123/Free-Official-Youtube-Content",
+  "cat": "legal",
+  "platform": "web",
+  "tags": [
+   "YouTube",
+   "Official",
+   "Index"
+  ],
+  "note": "Official free channels for cartoons, TV and sport.",
+  "pick": true
+ },
+ {
+  "id": "nuvio",
+  "name": "Nuvio",
+  "url": "https://github.com/NuvioMedia/NuvioMobile",
+  "cat": "apps",
+  "platform": "android",
+  "tags": [
+   "Movies",
+   "TV",
+   "Anime",
+   "Open source"
+  ],
+  "note": "Stremio-style all-rounder with a plugin library.",
+  "pick": true
+ },
+ {
+  "id": "stremio",
+  "name": "Stremio",
+  "url": "https://www.stremio.com/",
+  "cat": "apps",
+  "platform": "android",
+  "tags": [
+   "Movies",
+   "TV",
+   "Torrent"
+  ],
+  "note": "Classic addon-based media centre.",
+  "pick": false
+ },
+ {
+  "id": "cloudstream",
+  "name": "CloudStream",
+  "url": "https://github.com/recloudstream/cloudstream",
+  "cat": "apps",
+  "platform": "android",
+  "tags": [
+   "Movies",
+   "TV",
+   "Anime",
+   "Extensions"
+  ],
+  "note": "Extension repos for nearly everything.",
+  "pick": true
+ },
+ {
+  "id": "vysetv",
+  "name": "VyseTV",
+  "url": "https://vysetv.cc/",
+  "cat": "apps",
+  "platform": "android",
+  "tags": [
+   "Movies",
+   "TV",
+   "Live TV",
+   "Open source"
+  ],
+  "note": "Movies, TV, anime and live channels in one app.",
+  "pick": false
+ },
+ {
+  "id": "cinehd",
+  "name": "CineHD",
+  "url": "https://cinehd.dev/",
+  "cat": "apps",
+  "platform": "android",
+  "tags": [
+   "Movies",
+   "TV",
+   "Drama",
+   "Live TV"
+  ],
+  "note": "Broad catalogue including drama and live TV.",
+  "pick": false
+ },
+ {
+  "id": "skystream",
+  "name": "SkyStream",
+  "url": "https://skystream.site/",
+  "cat": "apps",
+  "platform": "android",
+  "tags": [
+   "Movies",
+   "TV",
+   "Anime"
+  ],
+  "note": "Modern all-in-one streaming app.",
+  "pick": false
+ },
+ {
+  "id": "kinohd",
+  "name": "KinoHD",
+  "url": "https://kinohd.app/",
+  "cat": "apps",
+  "platform": "android",
+  "tags": [
+   "Movies",
+   "TV",
+   "Anime"
+  ],
+  "note": "Fast player with subtitles.",
+  "pick": false
+ },
+ {
+  "id": "vyla-go",
+  "name": "Vyla Go",
+  "url": "https://vyla.cc/products/go",
+  "cat": "apps",
+  "platform": "android",
+  "tags": [
+   "Movies",
+   "TV",
+   "Anime"
+  ],
+  "note": "Vyla's mobile app.",
+  "pick": false
+ },
+ {
+  "id": "p-stream",
+  "name": "P-Stream",
+  "url": "https://github.com/pennythiefuk/P-Stream-Releases",
+  "cat": "apps",
+  "platform": "android",
+  "tags": [
+   "Movies",
+   "TV",
+   "Anime"
+  ],
+  "note": "Native P-Stream build.",
+  "pick": false
+ },
+ {
+  "id": "flixclusive",
+  "name": "Flixclusive",
+  "url": "https://github.com/flixclusiveorg/Flixclusive",
+  "cat": "apps",
+  "platform": "android",
+  "tags": [
+   "Movies",
+   "TV",
+   "Plugins"
+  ],
+  "note": "Plugin-driven movies and TV.",
+  "pick": false
+ },
+ {
+  "id": "vega",
+  "name": "Vega",
+  "url": "https://github.com/Zenda-Cross/vega-app",
+  "cat": "apps",
+  "platform": "android",
+  "tags": [
+   "Movies",
+   "TV",
+   "Open source"
+  ],
+  "note": "Lean open-source streamer.",
+  "pick": false
+ },
+ {
+  "id": "anikku",
+  "name": "Anikku",
+  "url": "https://anikku-app.github.io/",
+  "cat": "apps",
+  "platform": "android",
+  "tags": [
+   "Anime",
+   "Extensions"
+  ],
+  "note": "Aniyomi fork with a big extension ecosystem.",
+  "pick": true
+ },
+ {
+  "id": "anymex",
+  "name": "AnymeX",
+  "url": "https://anymex.vercel.app/",
+  "cat": "apps",
+  "platform": "android",
+  "tags": [
+   "Anime",
+   "Manga",
+   "Extensions"
+  ],
+  "note": "Anime and manga in one tracker.",
+  "pick": false
+ },
+ {
+  "id": "hayase",
+  "name": "Hayase",
+  "url": "https://hayase.watch/",
+  "cat": "apps",
+  "platform": "android",
+  "tags": [
+   "Anime",
+   "Torrent"
+  ],
+  "note": "Torrent streaming with extensions.",
+  "pick": false
+ },
+ {
+  "id": "tatakai-app",
+  "name": "Tatakai App",
+  "url": "https://tatakai.app/",
+  "cat": "apps",
+  "platform": "android",
+  "tags": [
+   "Anime",
+   "Extensions"
+  ],
+  "note": "Extension-based anime app.",
+  "pick": false
+ },
+ {
+  "id": "anistation",
+  "name": "AniStation",
+  "url": "https://www.anistation.top/",
+  "cat": "apps",
+  "platform": "android",
+  "tags": [
+   "Anime"
+  ],
+  "note": "Anime streaming app.",
+  "pick": false
+ },
+ {
+  "id": "animiru",
+  "name": "Animiru",
+  "url": "https://github.com/Quickdesh/Animiru",
+  "cat": "apps",
+  "platform": "android",
+  "tags": [
+   "Anime",
+   "Open source"
+  ],
+  "note": "Open-source Aniyomi client.",
+  "pick": false
+ },
+ {
+  "id": "freetv",
+  "name": "FreeTV",
+  "url": "https://github.com/phstudio2/FreeTV",
+  "cat": "apps",
+  "platform": "android",
+  "tags": [
+   "Live TV",
+   "Open source"
+  ],
+  "note": "Open-source live TV app.",
+  "pick": false
+ },
+ {
+  "id": "tiwee",
+  "name": "Tiwee",
+  "url": "https://github.com/neffex97/Tiwee",
+  "cat": "apps",
+  "platform": "android",
+  "tags": [
+   "IPTV",
+   "Open source"
+  ],
+  "note": "Clean IPTV player for any M3U list.",
+  "pick": false
+ },
+ {
+  "id": "adrama",
+  "name": "aDrama",
+  "url": "https://adrama.app/",
+  "cat": "apps",
+  "platform": "android",
+  "tags": [
+   "Drama",
+   "Asian"
+  ],
+  "note": "Asian drama app.",
+  "pick": false
+ },
+ {
+  "id": "kodi",
+  "name": "Kodi",
+  "url": "https://kodi.tv/",
+  "cat": "apps",
+  "platform": "android",
+  "tags": [
+   "Movies",
+   "TV",
+   "Anime",
+   "Addons"
+  ],
+  "note": "Media centre, build with your own addons.",
+  "pick": false
+ },
+ {
+  "id": "grayjay",
+  "name": "Grayjay",
+  "url": "https://grayjay.app/",
+  "cat": "apps",
+  "platform": "android",
+  "tags": [
+   "YouTube",
+   "Twitch",
+   "Open source"
+  ],
+  "note": "Follow creators across platforms.",
+  "pick": false
+ },
+ {
+  "id": "nuvio-ios",
+  "name": "Nuvio iOS",
+  "url": "https://github.com/NuvioMedia/NuvioMobile",
+  "cat": "apps",
+  "platform": "ios",
+  "tags": [
+   "Movies",
+   "TV",
+   "Anime"
+  ],
+  "note": "Same catalogue as the Android app, via TestFlight.",
+  "pick": false
+ },
+ {
+  "id": "shirox",
+  "name": "Shirox",
+  "url": "https://shiroxapp.github.io/",
+  "cat": "apps",
+  "platform": "ios",
+  "tags": [
+   "Movies",
+   "TV",
+   "Anime",
+   "Modules"
+  ],
+  "note": "Module-based iOS streamer.",
+  "pick": true
+ },
+ {
+  "id": "shiopa",
+  "name": "Shiopa",
+  "url": "https://help.shiopa.com/docs/",
+  "cat": "apps",
+  "platform": "ios",
+  "tags": [
+   "Movies",
+   "TV",
+   "Anime"
+  ],
+  "note": "Polished iOS streaming app.",
+  "pick": false
+ },
+ {
+  "id": "vyla-igo",
+  "name": "Vyla iGo",
+  "url": "https://vyla.cc/products/go",
+  "cat": "apps",
+  "platform": "ios",
+  "tags": [
+   "Movies",
+   "TV",
+   "Anime"
+  ],
+  "note": "iOS build of Vyla.",
+  "pick": false
+ },
+ {
+  "id": "ketsu",
+  "name": "Ketsu",
+  "url": "https://ketsu.app/",
+  "cat": "apps",
+  "platform": "ios",
+  "tags": [
+   "Anime"
+  ],
+  "note": "Anime app for iPhone.",
+  "pick": false
+ },
+ {
+  "id": "manatan",
+  "name": "Manatan",
+  "url": "https://manatan.com/",
+  "cat": "apps",
+  "platform": "ios",
+  "tags": [
+   "Anime",
+   "Manga"
+  ],
+  "note": "Anime and manga reader.",
+  "pick": false
+ },
+ {
+  "id": "tatakai-ios",
+  "name": "Tatakai iOS",
+  "url": "https://tatakai.app/",
+  "cat": "apps",
+  "platform": "ios",
+  "tags": [
+   "Anime",
+   "Extensions"
+  ],
+  "note": "Tatakai for iOS.",
+  "pick": false
+ },
+ {
+  "id": "streamyfin",
+  "name": "Streamyfin",
+  "url": "https://github.com/streamyfin/streamyfin",
+  "cat": "apps",
+  "platform": "ios",
+  "tags": [
+   "Jellyfin",
+   "Open source"
+  ],
+  "note": "Jellyfin client.",
+  "pick": false
+ },
+ {
+  "id": "outplayer",
+  "name": "OutPlayer",
+  "url": "https://outplayer.app/",
+  "cat": "apps",
+  "platform": "ios",
+  "tags": [
+   "Player",
+   "Subtitles"
+  ],
+  "note": "Swipe-friendly video player.",
+  "pick": false
+ },
+ {
+  "id": "infuse",
+  "name": "Infuse",
+  "url": "https://firecore.com/infuse",
+  "cat": "apps",
+  "platform": "ios",
+  "tags": [
+   "Player",
+   "Subtitles"
+  ],
+  "note": "Premium player for network shares.",
+  "pick": false
+ }
+]
