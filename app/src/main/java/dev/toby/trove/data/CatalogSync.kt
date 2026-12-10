@@ -23,14 +23,23 @@ data class CatalogUpdate(
  */
 object CatalogSync {
 
-    private const val URL =
+    private const val API =
+        "https://api.github.com/repos/tobybt747-ship-it/trove/contents/app/src/main/assets/catalog.json"
+    private const val RAW =
         "https://raw.githubusercontent.com/tobybt747-ship-it/trove/main/app/src/main/assets/catalog.json"
     private const val UA = "Trove/1.1 (+https://github.com/tobybt747-ship-it/trove)"
 
     suspend fun refresh(context: Context): CatalogUpdate? = withContext(Dispatchers.IO) {
         val raw = download() ?: return@withContext null
-        if (Catalog.versionOf(raw) < Catalog.SCHEMA_VERSION) return@withContext null
-        val entries = runCatching { Catalog.parse(raw) }.getOrNull() ?: return@withContext null
+        if (Catalog.versionOf(raw) < Catalog.SCHEMA_VERSION) {
+            android.util.Log.w("CatalogSync", "Ignoring schema ${Catalog.versionOf(raw)}")
+            return@withContext null
+        }
+        val entries = runCatching { Catalog.parse(raw) }.getOrNull()
+        if (entries == null) {
+            android.util.Log.w("CatalogSync", "Parse failed")
+            return@withContext null
+        }
 
         val target = File(context.filesDir, "catalog.json")
         val baseline = if (target.exists()) {
@@ -52,24 +61,34 @@ object CatalogSync {
         CatalogUpdate(changed = true, entries = entries)
     }
 
-    private fun download(): String? {
+    private fun download(): String? =
+        fetch("$API?ref=main", "application/vnd.github.raw")
+            ?: fetch("$RAW?ts=${System.currentTimeMillis() / 60_000}", "application/json")
+
+    private fun fetch(url: String, accept: String): String? {
         var connection: HttpURLConnection? = null
         return try {
-            val stamp = System.currentTimeMillis() / 60_000
-            connection = URL("$URL?ts=$stamp").openConnection() as HttpURLConnection
+            connection = URL(url).openConnection() as HttpURLConnection
             connection.apply {
                 requestMethod = "GET"
                 connectTimeout = 12_000
                 readTimeout = 20_000
                 instanceFollowRedirects = true
                 setRequestProperty("User-Agent", UA)
-                setRequestProperty("Accept", "application/json")
+                setRequestProperty("Accept", accept)
             }
-            if (connection.responseCode != 200) return null
+            if (connection.responseCode != 200) {
+                android.util.Log.w("CatalogSync", "HTTP ${connection.responseCode} for $url")
+                return null
+            }
             val bytes = connection.inputStream.use { it.readBytes() }
-            if (bytes.isEmpty() || bytes.size > 4_000_000) return null
+            if (bytes.isEmpty() || bytes.size > 4_000_000) {
+                android.util.Log.w("CatalogSync", "Bad payload: ${bytes.size} bytes")
+                return null
+            }
             String(bytes, Charsets.UTF_8)
-        } catch (_: Exception) {
+        } catch (e: Exception) {
+            android.util.Log.w("CatalogSync", "Download failed for $url", e)
             null
         } finally {
             connection?.disconnect()

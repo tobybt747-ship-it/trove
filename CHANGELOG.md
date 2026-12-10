@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.1 — 10 December 2026
+
+- Catalogue sync now uses the GitHub Contents API, with raw.githubusercontent as a
+  fallback, so a freshly pushed catalogue is picked up without waiting on a CDN cache.
+- Sync failures are logged for easier diagnosis; the last successful sync time and entry
+  count are shown in About.
+
 ## 1.1.0 — 10 December 2026
 
 - Real site icons on every card, detail hero and related strip, with a tinted initial as

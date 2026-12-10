@@ -43,7 +43,7 @@ saved entries.
 
 ## Install
 
-Grab `Trove-1.1.0.apk` from the [latest release](https://github.com/tobybt747-ship-it/trove/releases/latest)
+Grab `Trove-1.1.1.apk` from the [latest release](https://github.com/tobybt747-ship-it/trove/releases/latest)
 and open it on your phone (Android 8.0 or newer). It is a personal build signed with a
 debug key, so you may need to allow installs from your browser or file manager.
 

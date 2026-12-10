@@ -244,7 +244,7 @@ fun AboutScreen(vm: TroveViewModel, modifier: Modifier = Modifier) {
         item {
             Column(Modifier.padding(top = 4.dp)) {
                 Text(
-                    "Trove 1.1.0 · dev.toby.trove",
+                    "Trove 1.1.1 · dev.toby.trove",
                     style = MaterialTheme.typography.labelMedium,
                     color = scheme.onSurfaceVariant,
                 )
