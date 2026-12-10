@@ -78,6 +78,7 @@ fun HomeScreen(
     val picksFirst by vm.picksFirst.collectAsStateWithLifecycle()
     val favorites by vm.favorites.collectAsStateWithLifecycle()
     val results by vm.results.collectAsStateWithLifecycle()
+    val all by vm.all.collectAsStateWithLifecycle()
 
     val scheme = MaterialTheme.colorScheme
     val accent = catAccent(if (category == Cat.ALL) Cat.ALL else category, scheme)
@@ -100,7 +101,7 @@ fun HomeScreen(
                     )
                     Spacer(Modifier.height(3.dp))
                     Text(
-                        "${vm.all.size} hand-checked places to stream films, TV, anime and live sport.",
+                        "${all.size} hand-checked places to stream films, TV, anime and live sport.",
                         style = MaterialTheme.typography.bodySmall,
                         color = scheme.onSurfaceVariant,
                     )
@@ -264,7 +265,8 @@ fun SavedScreen(
     modifier: Modifier = Modifier,
 ) {
     val favorites by vm.favorites.collectAsStateWithLifecycle()
-    val saved = vm.all.filter { it.id in favorites }
+    val all by vm.all.collectAsStateWithLifecycle()
+    val saved = all.filter { it.id in favorites }
         .sortedWith(compareBy(String.CASE_INSENSITIVE_ORDER) { it.name })
     val scheme = MaterialTheme.colorScheme
 

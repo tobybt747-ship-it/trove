@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.1.0 — 10 December 2026
+
+- Real site icons on every card, detail hero and related strip, with a tinted initial as
+  fallback.
+- Live status dots: green up, amber unsure, red down, checked quietly in the background.
+- Ads chip on every card: green = no ads, amber = light ads, red = ad-heavy, built from
+  FMHY grading plus per-site checks.
+- Catalogue sync: entries update from GitHub every 12 hours; versioned JSON stops an
+  older list from overwriting a newer one. Manual “Sync now” and status toggle in About.
+- Added W2W (w2w.lol) to the index section.
+- New entries get their icon fetched lazily and cached on-device.
+
 ## 1.0.0 — 10 December 2026
 
 First release.

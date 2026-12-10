@@ -5,6 +5,7 @@ import androidx.compose.animation.animateContentSize
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.combinedClickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -14,6 +15,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -41,6 +43,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -60,6 +63,8 @@ import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import dev.toby.trove.data.SiteStatus
+import dev.toby.trove.data.SiteStatusStore
 
 @Composable
 fun AccentGlow(modifier: Modifier = Modifier, accent: Color) {
@@ -90,6 +95,87 @@ fun TagPill(text: String, accent: Color, dim: Boolean = false) {
             color = lerp(accent, MaterialTheme.colorScheme.onSurface, 0.22f),
             maxLines = 1,
             modifier = Modifier.padding(horizontal = 7.dp, vertical = 2.5.dp),
+        )
+    }
+}
+
+private val adTagNames = setOf("popup-free", "free with ads", "no ads", "ad toggle")
+
+/** Ad tags are redundant now that every card carries an ads chip. */
+fun displayTags(tags: List<String>): List<String> =
+    tags.filterNot { it.lowercase() in adTagNames }
+
+/** Green, amber or red chip spelling out a site's ad load. */
+@Composable
+fun AdsBadge(level: AdsLevel, modifier: Modifier = Modifier, tint: Color? = null) {
+    val dark = MaterialTheme.colorScheme.background.luminance() < 0.5f
+    val dotColor = when (level) {
+        AdsLevel.NONE -> Color(0xFF34A853)
+        AdsLevel.LIGHT -> Color(0xFFF9AB00)
+        AdsLevel.HEAVY -> Color(0xFFEA4335)
+    }
+    val content = tint ?: when (level) {
+        AdsLevel.NONE -> if (dark) Color(0xFF8FE3A3) else Color(0xFF1E7B34)
+        AdsLevel.LIGHT -> if (dark) Color(0xFFF5C451) else Color(0xFF8A5A00)
+        AdsLevel.HEAVY -> if (dark) Color(0xFFF2A6A0) else Color(0xFFB3261E)
+    }
+    Surface(
+        color = content.copy(alpha = if (tint != null) 0.18f else 0.16f),
+        shape = CircleShape,
+        modifier = modifier,
+    ) {
+        Row(
+            modifier = Modifier.padding(horizontal = 6.dp, vertical = 2.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Box(Modifier.size(6.dp).clip(CircleShape).background(dotColor))
+            Spacer(Modifier.width(4.dp))
+            Text(
+                text = level.label,
+                style = MaterialTheme.typography.labelSmall,
+                color = content,
+                maxLines = 1,
+            )
+        }
+    }
+}
+
+@Composable
+fun SiteStatusDot(status: SiteStatus, ring: Color, modifier: Modifier = Modifier) {
+    val color = when (status) {
+        SiteStatus.UP -> Color(0xFF34A853)
+        SiteStatus.UNSURE -> Color(0xFFF9AB00)
+        SiteStatus.DOWN -> Color(0xFFEA4335)
+        else -> Color(0xFF9AA0A6)
+    }
+    Box(
+        modifier = modifier
+            .size(11.dp)
+            .clip(CircleShape)
+            .background(color)
+            .border(1.5.dp, ring, CircleShape),
+    )
+}
+
+/** Kicks off (or reuses) a background reachability check for this entry. */
+@Composable
+fun SiteStatusBadge(entry: Entry, ring: Color, modifier: Modifier = Modifier) {
+    LaunchedEffect(entry.url) { SiteStatusStore.ensure(entry.domain, entry.url) }
+    SiteStatusDot(SiteStatusStore.status(entry.domain), ring, modifier)
+}
+
+/** Dot plus a one-word verdict, for the detail hero. */
+@Composable
+fun SiteStatusText(entry: Entry, tint: Color, modifier: Modifier = Modifier) {
+    LaunchedEffect(entry.url) { SiteStatusStore.ensure(entry.domain, entry.url) }
+    val status = SiteStatusStore.status(entry.domain)
+    Row(modifier, verticalAlignment = Alignment.CenterVertically) {
+        SiteStatusDot(status, tint.copy(alpha = 0.35f))
+        Spacer(Modifier.width(5.dp))
+        Text(
+            text = status.label,
+            style = MaterialTheme.typography.labelSmall,
+            color = tint.copy(alpha = 0.85f),
         )
     }
 }
@@ -125,7 +211,14 @@ fun EntryCard(
                 modifier = Modifier.padding(start = 11.dp, top = 10.dp, bottom = 10.dp, end = 4.dp),
                 verticalAlignment = Alignment.CenterVertically,
             ) {
-                EntryIcon(entry = entry, accent = accent)
+                Box {
+                    EntryIcon(entry = entry, accent = accent)
+                    SiteStatusBadge(
+                        entry = entry,
+                        ring = tintFor(accent, scheme),
+                        modifier = Modifier.align(Alignment.BottomEnd).offset(x = 2.dp, y = 2.dp),
+                    )
+                }
                 Spacer(Modifier.width(12.dp))
                 Column(Modifier.weight(1f)) {
                     Row(verticalAlignment = Alignment.CenterVertically) {
@@ -147,17 +240,22 @@ fun EntryCard(
                         }
                     }
                     Spacer(Modifier.height(1.dp))
-                    Text(
-                        text = entry.domain,
-                        style = MaterialTheme.typography.labelSmall,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                        maxLines = 1,
-                        overflow = TextOverflow.Ellipsis,
-                    )
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Text(
+                            text = entry.domain,
+                            style = MaterialTheme.typography.labelSmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis,
+                            modifier = Modifier.weight(1f),
+                        )
+                        Spacer(Modifier.width(4.dp))
+                        AdsBadge(entry.ads)
+                    }
                     if (entry.tags.isNotEmpty()) {
                         Spacer(Modifier.height(5.dp))
                         Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
-                            entry.tags.take(3).forEach { TagPill(it, accent) }
+                            displayTags(entry.tags).take(3).forEach { TagPill(it, accent) }
                         }
                     }
                 }

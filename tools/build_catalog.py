@@ -8,6 +8,7 @@ import re
 from pathlib import Path
 
 # name, url, category, platform, tags, note, editor's pick
+SCHEMA_VERSION = 2
 E = [
     # ---------------------------------------------------------------- movies
     ("Vumeto", "https://vumeto.live/", "movies", "web", ["4K", "Dual audio", "Subs"], "Fast 4K player with an ad toggle and external subtitles.", True),
@@ -142,6 +143,7 @@ E = [
     ("Wotaku", "https://wotaku.wiki/websites", "anime", "web", ["Index", "Downloads", "Software"], "Anime index with a download tab and extension guides.", False),
     ("The Index", "https://theindex.moe/library/anime", "anime", "web", ["Index", "Reviews", "DDL"], "Detailed pros/cons for every anime site.", False),
     ("JustIndex", "https://justindex.cc/", "anime", "web", ["Index", "App list"], "Cleanest modern anime index; mirrors at projectjust.xyz.", True),
+    ("W2W", "https://w2w.lol/", "anime", "web", ["Index", "Movies", "Live TV"], "Where 2 Watch: 112 hand-sorted free sites with regular link checks.", True),
     ("Kuroiru", "https://kuroiru.co/", "anime", "web", ["Search"], "Multi-site anime search engine.", False),
     ("AnimeXin", "https://animexin.dev/", "anime", "web", ["Donghua", "Subs"], "Donghua with English subs.", False),
     ("Lucifer Donghua", "https://luciferdonghua.in/", "anime", "web", ["Donghua", "Subs"], "Big donghua library.", False),
@@ -250,6 +252,73 @@ E = [
     ("Infuse", "https://firecore.com/infuse", "apps", "ios", ["Player", "Subtitles"], "Premium player for network shares.", False),
 ]
 
+# FMHY's stream-site grading (github.com/fmhy/FMHY/wiki/Stream-Site-Grading):
+# ✔️ = redirect ads non-existent or easily disabled, 🟡 = some, ❌ = aggressive.
+# This is our starting point; tags and the curated map below can override it.
+ADS_GRADED = {
+    "4Movie": "none", "7Movies": "none", "AZMovies": "some", "ArrowTV": "none",
+    "Atlantic": "none", "Bikiniflix": "some", "BingeBang": "none", "Bingr": "none",
+    "Chillflix": "none", "CineBros": "none", "CineLite": "none", "CinebyTV": "heavy",
+    "Cinema BZ": "none", "CinemaOS": "none", "Cineshine": "none", "Daoban": "none",
+    "DuaFile": "some", "EE3": "none", "Ev01": "heavy", "Flixer": "none",
+    "FlyStream": "none", "FshareTV": "heavy", "Ghostflix": "none", "HDToday": "none",
+    "HiveX": "none", "HollyMovieHD": "heavy", "HydraHD": "heavy", "Kaizoku": "none",
+    "Koddo": "none", "LE MOVIE": "none", "M-Zone": "none", "M4uHD": "none",
+    "Mapple": "heavy", "MeowTV": "none", "MilkBox": "heavy", "MoanaTV": "none",
+    "Moonflix": "none", "MovieNerds": "none", "Movy": "none", "NEPU": "heavy",
+    "NOVA": "none", "NOXX": "some", "Nexa": "none", "OnionPlay": "some",
+    "Pawflix": "some", "PopcornMovies": "none", "PressPlay": "some", "PrimeWire": "heavy",
+    "Primeshows": "none", "RIVO": "none", "Reeflix": "none", "Reelby": "none",
+    "Reelix": "none", "RidoMovies": "heavy", "ShowBox": "none", "ShuttleTV": "none",
+    "Sleepy": "none", "Spacedom": "none", "Stellar": "none", "SubZero": "none",
+    "SweetFox": "none", "TaroFlix": "none", "ThugTV": "none", "Tonitrus": "none",
+    "VidPlay": "none", "Vivarium": "none", "Vumeto": "none", "VylaTube": "none",
+    "WatchOrbit": "heavy", "Way2Movies": "none", "Willow": "some", "YesMovies": "heavy",
+    "Youplex": "heavy", "ZXCSTREAM": "none", "ZetMoon": "none",
+}
+
+# Hand-checked for the sections FMHY does not grade.
+ADS_BY_NAME = {
+    # Free & legal: official services, some ad-supported.
+    "Tubi": "light", "Pluto TV": "light", "Plex": "light", "Roku Channel": "light",
+    "JustWatch": "none", "Internet Archive": "none", "Open Culture": "none",
+    "Kanopy": "none", "Hoopla": "none", "BBC iPlayer": "none", "7plus": "light",
+    "Viki": "light", "ARTE": "none", "Filmzie": "light", "Official YouTube": "none",
+    # Apps: open-source players are ad-free; a few web-wrapper apps are not.
+    "CineHD": "light", "SkyStream": "light", "KinoHD": "light", "Vyla Go": "light",
+    "Vyla iGo": "light",
+    # Live TV.
+    "Xumo Play": "light", "Puffer": "none", "TVChannelLists": "none", "EasyWebTV": "none",
+    # Downloads.
+    "AniDL": "none", "AnimeTosho": "none", "Beatrice Raws": "none", "nibl": "none",
+    "NoobSubs": "none", "Tokyo Toshokan": "light", "Otakuness": "light",
+    "AnimeOut": "light", "Kayoanime": "heavy",
+    # Drama.
+    "AsianCrush": "light", "KissKH": "heavy",
+    # Indexes and directories.
+    "EverythingMoe": "none", "Wotaku": "none", "The Index": "none", "JustIndex": "none",
+    "W2W": "none", "Kuroiru": "none",
+}
+
+
+def ads_level(name: str, tags: list[str], cat: str) -> str:
+    if name in ADS_BY_NAME:
+        return ADS_BY_NAME[name]
+    lowered = {t.lower() for t in tags}
+    if "no ads" in lowered or "popup-free" in lowered:
+        return "none"
+    if "ad toggle" in lowered or "free with ads" in lowered:
+        return "light"
+    if name in ADS_GRADED:
+        level = ADS_GRADED[name]
+        return "light" if level == "some" else level
+    if cat in ("legal", "apps"):
+        return "none"
+    if cat == "downloads":
+        return "light"
+    # Unrated free streaming, live and drama sites almost always run ads.
+    return "heavy"
+
 
 def slug(text: str) -> str:
     s = re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
@@ -273,10 +342,12 @@ def main() -> None:
             "tags": tags,
             "note": note,
             "pick": pick,
+            "ads": ads_level(name, tags, cat),
         })
     out = Path(__file__).resolve().parent.parent / "app/src/main/assets/catalog.json"
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(json.dumps(rows, ensure_ascii=False, indent=1) + "\n")
+    document = {"version": SCHEMA_VERSION, "entries": rows}
+    out.write_text(json.dumps(document, ensure_ascii=False, indent=1) + "\n")
     picks = sum(1 for r in rows if r["pick"])
     cats = {}
     for r in rows:

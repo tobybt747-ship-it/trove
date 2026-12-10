@@ -1,7 +1,9 @@
 package dev.toby.trove.ui
 
+import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -12,6 +14,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.OpenInNew
@@ -23,11 +26,14 @@ import androidx.compose.material3.SingleChoiceSegmentedButtonRow
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
@@ -39,9 +45,14 @@ fun AboutScreen(vm: TroveViewModel, modifier: Modifier = Modifier) {
     val themeMode by vm.themeMode.collectAsState()
     val dynamic by vm.dynamicColor.collectAsState()
     val picksFirst by vm.picksFirst.collectAsState()
+    val statusChecks by vm.statusChecks.collectAsState()
+    val autoUpdate by vm.autoUpdate.collectAsState()
+    val syncing by vm.syncing.collectAsState()
+    val lastSync by vm.lastSync.collectAsState()
+    val lastSyncCount by vm.lastSyncCount.collectAsState()
     val context = LocalContext.current
     val accent = catAccent(Cat.ANIME, scheme)
-    val picks = vm.all.count { it.pick }
+    val picks = vm.all.value.count { it.pick }
 
     LazyColumn(
         modifier = modifier.fillMaxSize(),
@@ -67,7 +78,7 @@ fun AboutScreen(vm: TroveViewModel, modifier: Modifier = Modifier) {
 
         item {
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                StatTile("${vm.all.size}", "entries", Modifier.weight(1f), accent)
+                StatTile("${vm.all.value.size}", "entries", Modifier.weight(1f), accent)
                 StatTile("$picks", "picks", Modifier.weight(1f), catAccent(Cat.MOVIES, scheme))
                 StatTile("${Cat.entries.size - 1}", "sections", Modifier.weight(1f), catAccent(Cat.LIVE, scheme))
             }
@@ -116,6 +127,65 @@ fun AboutScreen(vm: TroveViewModel, modifier: Modifier = Modifier) {
                 modifier = Modifier.fillMaxWidth(),
             ) {
                 Column(Modifier.padding(16.dp)) {
+                    Text("Live status & updates", style = MaterialTheme.typography.titleMedium)
+                    Spacer(Modifier.height(4.dp))
+                    SettingSwitch(
+                        title = "Site status dots",
+                        subtitle = "Green is up, amber is unsure, red is down. Checked once per session, quietly in the background.",
+                        checked = statusChecks,
+                        onCheckedChange = { vm.setStatusChecks(it) },
+                    )
+                    SettingSwitch(
+                        title = "Catalogue updates",
+                        subtitle = "Fetch the latest entry list from GitHub every 12 hours, falling back to the built-in one.",
+                        checked = autoUpdate,
+                        onCheckedChange = { vm.setAutoUpdate(it) },
+                    )
+                    Spacer(Modifier.height(2.dp))
+                    Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                        DotLabel("Up", Color(0xFF34A853))
+                        DotLabel("Unsure", Color(0xFFF9AB00))
+                        DotLabel("Down", Color(0xFFEA4335))
+                    }
+                    Spacer(Modifier.height(6.dp))
+                    Text(
+                        "Ads chips: green is no ads, amber is light ads, red means expect popups. Levels come from FMHY grading and our own checks.",
+                        style = MaterialTheme.typography.labelSmall,
+                        color = scheme.onSurfaceVariant,
+                    )
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        verticalAlignment = Alignment.CenterVertically,
+                    ) {
+                        Column(Modifier.weight(1f).padding(end = 12.dp)) {
+                            Text(
+                                if (syncing) "Checking GitHub…" else if (lastSync == 0L) {
+                                    "Never synced"
+                                } else {
+                                    "Synced ${ago(lastSync)} · $lastSyncCount entries"
+                                },
+                                style = MaterialTheme.typography.labelSmall,
+                                color = scheme.onSurfaceVariant,
+                            )
+                        }
+                        TextButton(
+                            onClick = { vm.refreshCatalog() },
+                            enabled = !syncing,
+                        ) {
+                            Text(if (syncing) "Syncing…" else "Sync now")
+                        }
+                    }
+                }
+            }
+        }
+
+        item {
+            Surface(
+                color = scheme.surfaceContainer,
+                shape = RoundedCornerShape(22.dp),
+                modifier = Modifier.fillMaxWidth(),
+            ) {
+                Column(Modifier.padding(16.dp)) {
                     Text("How to use it", style = MaterialTheme.typography.titleMedium)
                     Spacer(Modifier.height(8.dp))
                     Step("1", "Find a place", "Search or pick a section. Verified ticks mark editor's picks.")
@@ -139,6 +209,7 @@ fun AboutScreen(vm: TroveViewModel, modifier: Modifier = Modifier) {
                     SourceRow("Wotaku", "https://wotaku.wiki/websites?t=download", accent)
                     SourceRow("The Index", "https://theindex.moe/collection/ddl", accent)
                     SourceRow("JustIndex", "https://justindex.cc/", accent)
+                    SourceRow("W2W", "https://w2w.lol/", accent)
                     SourceRow("TV Channel Lists", "https://www.tvchannellists.com/", accent)
                     Spacer(Modifier.height(6.dp))
                     Text(
@@ -173,12 +244,12 @@ fun AboutScreen(vm: TroveViewModel, modifier: Modifier = Modifier) {
         item {
             Column(Modifier.padding(top = 4.dp)) {
                 Text(
-                    "Trove 1.0.0 · dev.toby.trove",
+                    "Trove 1.1.0 · dev.toby.trove",
                     style = MaterialTheme.typography.labelMedium,
                     color = scheme.onSurfaceVariant,
                 )
                 Text(
-                    "Local only. No network calls, no analytics, no accounts.",
+                    "No analytics, no accounts, no ads. The network is only used for status checks and catalogue sync.",
                     style = MaterialTheme.typography.labelSmall,
                     color = scheme.outline,
                 )
@@ -281,6 +352,29 @@ private fun SourceRow(name: String, url: String, accent: androidx.compose.ui.gra
             contentDescription = null,
             tint = accent,
             modifier = Modifier.size(15.dp),
+        )
+    }
+}
+
+private fun ago(at: Long): String {
+    val minutes = ((System.currentTimeMillis() - at) / 60_000).coerceAtLeast(0)
+    return when {
+        minutes < 1 -> "just now"
+        minutes < 60 -> "${minutes}m ago"
+        minutes < 60 * 24 -> "${minutes / 60}h ago"
+        else -> "${minutes / (60 * 24)}d ago"
+    }
+}
+
+@Composable
+private fun DotLabel(text: String, accent: Color) {
+    Row(verticalAlignment = Alignment.CenterVertically) {
+        Box(Modifier.size(8.dp).clip(CircleShape).background(accent))
+        Spacer(Modifier.width(4.dp))
+        Text(
+            text,
+            style = MaterialTheme.typography.labelSmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
     }
 }

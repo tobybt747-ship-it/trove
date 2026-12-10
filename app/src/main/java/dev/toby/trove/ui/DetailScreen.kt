@@ -138,16 +138,22 @@ fun DetailScreen(
                                     style = MaterialTheme.typography.labelMedium,
                                     color = onAccent(accent).copy(alpha = 0.8f),
                                 )
+                                Spacer(Modifier.height(3.dp))
+                                SiteStatusText(entry = entry, tint = onAccent(accent))
                             }
                         }
                         Spacer(Modifier.height(14.dp))
-                        Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                        Row(
+                            horizontalArrangement = Arrangement.spacedBy(6.dp),
+                            verticalAlignment = Alignment.CenterVertically,
+                        ) {
                             ChipOnAccent(
                                 label = entry.platform.label,
                                 accent = accent,
                             )
                             ChipOnAccent(label = entry.cat.short, accent = accent)
                             if (entry.pick) ChipOnAccent(label = "Pick", accent = accent)
+                            AdsBadge(entry.ads, tint = onAccent(accent))
                         }
                         if (entry.tags.isNotEmpty()) {
                             Spacer(Modifier.height(10.dp))
@@ -155,7 +161,7 @@ fun DetailScreen(
                                 horizontalArrangement = Arrangement.spacedBy(6.dp),
                                 verticalArrangement = Arrangement.spacedBy(6.dp),
                             ) {
-                                entry.tags.forEach { tag ->
+                                displayTags(entry.tags).forEach { tag ->
                                     Surface(
                                         color = onAccent(accent).copy(alpha = 0.14f),
                                         shape = CircleShape,
@@ -262,7 +268,7 @@ fun DetailScreen(
             item {
                 Column(Modifier.padding(horizontal = 20.dp, vertical = 22.dp)) {
                     Text(
-                        "Links can move or expire. Trove bundles this catalogue on-device and never phones home. Use an ad blocker, and a VPN where your local law asks for one.",
+                        "Links can move or expire. Trove bundles the catalogue on-device and only checks sites for the status dots. Use an ad blocker, and a VPN where your local law asks for one.",
                         style = MaterialTheme.typography.labelSmall,
                         color = scheme.onSurfaceVariant,
                     )

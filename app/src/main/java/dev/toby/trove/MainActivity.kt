@@ -35,6 +35,7 @@ import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
@@ -103,8 +104,17 @@ private fun TroveApp(vm: TroveViewModel) {
     val context = LocalContext.current
     val scheme = MaterialTheme.colorScheme
     val favorites by vm.favorites.collectAsStateWithLifecycle()
+    val syncMessage by vm.syncMessage.collectAsStateWithLifecycle()
+    val all by vm.all.collectAsStateWithLifecycle()
     val snackbar = remember { SnackbarHostState() }
     val scope = rememberCoroutineScope()
+
+    LaunchedEffect(syncMessage) {
+        syncMessage?.let {
+            snackbar.showSnackbar(it)
+            vm.clearSyncMessage()
+        }
+    }
 
     var tab by rememberSaveable { mutableIntStateOf(0) }
     var detail by remember { mutableStateOf<Entry?>(null) }
@@ -188,7 +198,7 @@ private fun TroveApp(vm: TroveViewModel) {
                 DetailScreen(
                     entry = entry,
                     favorite = entry.id in favorites,
-                    all = vm.all,
+                    all = all,
                     onBack = { detail = null },
                     onToggleFavorite = { vm.toggleFavorite(entry.id) },
                     onOpen = { openEntry(context, entry.url) },

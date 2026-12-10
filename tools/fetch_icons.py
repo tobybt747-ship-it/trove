@@ -216,7 +216,8 @@ def main() -> int:
     parser.add_argument("--ids", nargs="*", help="only build these entry ids")
     args = parser.parse_args()
 
-    entries = json.loads(CATALOG.read_text(encoding="utf-8"))
+    document = json.loads(CATALOG.read_text(encoding="utf-8"))
+    entries = document["entries"] if isinstance(document, dict) else document
     if args.ids:
         wanted = set(args.ids)
         entries = [e for e in entries if e["id"] in wanted]

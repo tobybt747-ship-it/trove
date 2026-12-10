@@ -31,17 +31,81 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
+import java.io.File
+import java.net.HttpURLConnection
+import java.net.URL
+import java.net.URLEncoder
 
 /** Small in-memory cache so scrolling does not decode the same 128 px icon twice. */
 private val iconCache = object : LruCache<String, ImageBitmap>(6 * 1024 * 1024) {
     override fun sizeOf(key: String, value: ImageBitmap): Int = value.width * value.height * 4
 }
 
-private fun load(context: Context, id: String): ImageBitmap? = runCatching {
+private val iconMisses = java.util.Collections.synchronizedSet(HashSet<String>())
+
+private fun decode(bytes: ByteArray): ImageBitmap? =
+    BitmapFactory.decodeByteArray(bytes, 0, bytes.size)?.asImageBitmap()
+
+private fun bundled(context: Context, id: String): ImageBitmap? = runCatching {
     context.assets.open("icons/$id.png").use { stream ->
         BitmapFactory.decodeStream(stream)?.asImageBitmap()
     }
 }.getOrNull()
+
+private fun remoteIcon(domain: String): ByteArray? {
+    val quoted = URLEncoder.encode(domain, "UTF-8")
+    val sources = listOf(
+        "https://www.google.com/s2/favicons?domain=$quoted&sz=128",
+        "https://icons.duckduckgo.com/ip3/$quoted.ico",
+    )
+    for (source in sources) {
+        var connection: HttpURLConnection? = null
+        try {
+            connection = URL(source).openConnection() as HttpURLConnection
+            connection.apply {
+                connectTimeout = 6_000
+                readTimeout = 6_000
+                instanceFollowRedirects = true
+                setRequestProperty("User-Agent", "Mozilla/5.0 (Linux; Android 15) Chrome/126.0")
+            }
+            if (connection.responseCode == 200) {
+                val bytes = connection.inputStream.use { it.readBytes() }
+                if (bytes.size in 100..1_000_000) return bytes
+            }
+        } catch (_: Exception) {
+            // Try the next source, then fall back to the tinted initial.
+        } finally {
+            connection?.disconnect()
+        }
+    }
+    return null
+}
+
+private suspend fun load(context: Context, entry: Entry): ImageBitmap? {
+    bundled(context, entry.id)?.let { return it }
+
+    val cached = File(context.filesDir, "icons/${entry.id}.img")
+    if (cached.exists()) {
+        decode(runCatching { cached.readBytes() }.getOrNull() ?: ByteArray(0))?.let { return it }
+    }
+    if (entry.id in iconMisses) return null
+
+    val bytes = remoteIcon(entry.domain)
+    if (bytes == null) {
+        iconMisses += entry.id
+        return null
+    }
+    val bitmap = decode(bytes)
+    if (bitmap == null) {
+        iconMisses += entry.id
+        return null
+    }
+    runCatching {
+        cached.parentFile?.mkdirs()
+        cached.writeBytes(bytes)
+    }
+    return bitmap
+}
 
 /**
  * The site's own icon, bundled in assets and tinted by its section accent.
@@ -62,7 +126,7 @@ fun EntryIcon(
     val cached = remember(entry.id) { iconCache.get(entry.id) }
     val image by produceState<ImageBitmap?>(initialValue = cached, entry.id) {
         if (value == null) {
-            val loaded = withContext(Dispatchers.IO) { load(context, entry.id) }
+            val loaded = withContext(Dispatchers.IO) { load(context, entry) }
             if (loaded != null) iconCache.put(entry.id, loaded)
             value = loaded
         }
